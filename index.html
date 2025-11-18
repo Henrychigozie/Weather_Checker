@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+/* Page background */
+body {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Weather Card */
+.weather-container {
+  width: 360px;
+  padding: 30px;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #fff;
+}
+
+/* Title */
+.weather-container h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+/* Input group layout */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Inputs */
+#text1,
+#text2 {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+#text1::placeholder,
+#text2::placeholder {
+  color: #d0d0d0;
+}
+
+#text1:focus,
+#text2:focus {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+/* Button */
+button {
+  margin-top: 18px;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 242, 254, 0.3);
+}
+
+/* Output box */
+.weather-output,
+.weather-container p {
+  margin-top: 22px;
+  font-size: 17px;
+  color: #e6f7ff;
+  font-weight: 500;
+  min-height: 24px;
+  padding: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  backdrop-filter: blur(6px);
+}
+
+
+
+</style>
+<body>
+<div class="weather-container">
+  <h2>🌤 Weather Checker</h2>
+
+  <div class="input-group">
+    <input type="text" placeholder="Latitude" id="text1">
+    <input type="text" placeholder="Longitude" id="text2">
+  </div>
+
+  <button onclick="checkWeather()">Check Weather</button>
+
+  <p class="weather-output"></p>
+</div>
+  
+
+
+
+
+    <script src="cordinates.js">
+     
+    </script>
+</body>
+</html>
